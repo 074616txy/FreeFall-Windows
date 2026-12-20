@@ -1,0 +1,49 @@
+FreeFall 0.2.2  |  Windows 适配版  |  Windows Edition (x64)
+中文使用说明  /  English below
+
+独立开发的双语启动器，与 Freefall、OpenAI 无官方隶属关系。此程序未签名。
+下载后请先核对发布者和 SHA256，完整解压，保留 _internal 目录。未要求关闭任何安全软件。
+
+1. 先安装 Freefall 0.3.0 x64 到默认目录 C:\Program Files\Freefall。
+   https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0
+2. 打开 FreeFall.exe。右上角切换语言，点击「使用指南」或按 F1 查看操作步骤。点“离线演示”运行预设动作，无需账号。
+3. 使用模型需另装微软商店版 Codex 桌面应用，在本机登录 ChatGPT。
+   点“检查连接”验证登录和服务，不提交模型任务。无需单独安装 Python。
+4. 完整版的“语音输入”使用本机 Whisper。窗口内按住 F8 或按钮，松开后核对文字。
+   中文界面识别中文，英文界面识别英文。录音最长 30 秒。点击填入后仍需单独提交。
+   精简版仅支持键盘输入。两版都不包含 Freefall、Codex 或任何登录凭据。
+5. 共享前关闭隐私窗口。演练不会自动点击或输入，但可能向 OpenAI 发送整屏、任务及应用文字，
+   消耗订阅额度。官方客户端会记住已同意的服务。每次真实任务都需在界面手动确认。
+   如提示首次授权，请再次点共享，在原生终端按 Enter 同意或输入 n 后回车拒绝。
+   该次运行的原生输出可在终端查看。窗口内按 Esc 或点停止，原生端可连按两次 Esc。
+6. 分享截图前请检查原始日志中的个人路径、会话号和任务内容。原始输出保留原文。
+
+English
+Independent community launcher. Not affiliated with Freefall or OpenAI. Unsigned build.
+Verify the publisher and SHA256 before running. Extract the whole folder including _internal.
+
+1. Install Freefall 0.3.0 x64 in C:\Program Files\Freefall using the release link above.
+2. Open FreeFall.exe and choose English at the top right. Press F1 for the guide. Offline demo runs scripted
+   actions without a login. No separate Python install is needed.
+3. For real tasks, install Codex desktop from Microsoft Store and sign in with ChatGPT.
+   Check connection verifies the local session without submitting a model task.
+4. Full includes local Whisper dictation. Hold F8 or the button in the dictation window,
+   release, review and insert the transcript. Maximum 30 seconds. Recognition follows
+   the UI language. Lite is text-only. Neither includes Freefall, Codex or account data.
+5. Close sensitive windows before sharing. Dry runs do not click or type, but may send
+   the full screen, task and app text to OpenAI using your plan. The client remembers
+   approved services. The GUI asks before each real task. If first consent is required,
+   click Share again. In the official console press Enter to accept or n then Enter to
+   decline. Check the console for that run. Click Stop or use Esc in the GUI. In the
+   native client press Esc twice. Review raw logs for private data before posting.
+
+Compatibility
+Tested on Windows x64 with Freefall 0.3.0 and Codex desktop CLI 0.179.0-alpha.5.1.
+The bridge checks the Freefall adapter hash and Codex package path, ACL and signature.
+Upgrades may require an updated bridge. Original installed files are not modified.
+Full audio engine: https://github.com/ggml-org/whisper.cpp/releases/tag/b5907
+Model: https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin
+Third-party notices in licenses. Run FreeFall.exe --self-test for an offline GUI check.
+
+
+
